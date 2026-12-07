@@ -1,0 +1,43 @@
+{
+  "best_params": {
+    "model__batch_size": "32",
+    "model__bidirectional": "False",
+    "model__dropout": "0.5228763541126306",
+    "model__epochs": "50",
+    "model__hidden_size": "64",
+    "model__lr": "0.0011986281799901185",
+    "model__num_layers": "2",
+    "model__weight_decay": "2.324148449297577e-06"
+  },
+  "best_cv_roc_auc": 0.8610551607074901,
+  "test_metrics": {
+    "accuracy": 0.8068181818181818,
+    "roc_auc": 0.8571354689229305,
+    "f1": 0.6136363636363636
+  },
+  "n_features_after_preprocessing": 46,
+  "num_cols": [
+    "Tenure Months",
+    "Monthly Charges",
+    "Total Charges"
+  ],
+  "cat_cols": [
+    "Gender",
+    "Senior Citizen",
+    "Partner",
+    "Dependents",
+    "Phone Service",
+    "Multiple Lines",
+    "Internet Service",
+    "Online Security",
+    "Online Backup",
+    "Device Protection",
+    "Tech Support",
+    "Streaming TV",
+    "Streaming Movies",
+    "Contract",
+    "Paperless Billing",
+    "Payment Method"
+  ],
+  "seed": 42
+}
